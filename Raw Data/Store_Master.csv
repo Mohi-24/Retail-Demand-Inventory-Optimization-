@@ -1,0 +1,11 @@
+Store_ID,Store_Name,City,Region
+ S001     , SuperMart North 1 , Chandigarh     , North   
+ S002     , SuperMart South 1 , Coimbatore     , South   
+ S003     , SuperMart East 1  , Kolkata        , East    
+ S004     , SuperMart West 1  , Mumbai         , West    
+ S005     , SuperMart Central 1 , Bhopal       , Central 
+ S006     , SuperMart North 2 , Lucknow        , North   
+ S007     , SuperMart South 2 , Hyderabad      , South   
+ S008     , SuperMart East 2  , Bhubaneswar    , East    
+ S009     , SuperMart West 2  , Ahmedabad      , West    
+ S010     , SuperMart Central 2 , Nagpur       , Central 
